@@ -1,0 +1,60 @@
+# Entorno virtual: se reconstruye con requirements.txt
+.venv/
+
+*.egg-info/
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
+
+# Variables de entorno y secretos
+.env
+
+# Descargas originales de Inside Airbnb: traen datos personales y pesan
+# demasiado para versionar. La muestra de data/raw/ SI se versiona porque
+# src/generar_muestra.py la deja anonimizada (ver README).
+*.csv.gz
+
+# Datos pesados y modelos
+*.ckpt
+*.pth
+
+# Material docente del curso (referencia, no versionar)
+Material_Didactico_Semana_3/
+
+# Reseñas: el detallado trae nombres y comentarios (D5/D7) y el liviano
+# no aporta al pipeline; el insumo versionable es el agregado anonimizado
+# de data/processed/resenas_por_listing.csv
+data/raw/reviews*.csv
+
+# Artefactos generados: se regeneran al ejecutar los cuadernos o la
+# cadena del informe; no se versionan (el informe se entrega fuera del repo)
+docs/Informe_Final_*
+docs/mapa_conceptual.png
+docs/diagrama_clases_f3.png
+docs/guion_video_f4.md
+F4/diapositivas/
+F4/figuras/
+docs/comparacion_comodidades.csv
+docs/comodidades_por_estratos.csv
+docs/resumen_comodidades_estratos.csv
+docs/configuracion_dormitorios.csv
+docs/configuracion_banos.csv
+docs/configuracion_capacidad.csv
+docs/conteos_comuna_dormitorios.csv
+docs/resenas_comodidades.csv
+docs/idioma_comunas.csv
+docs/eficiencia_f3.csv
