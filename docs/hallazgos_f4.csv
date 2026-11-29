@@ -1,5 +1,0 @@
-eje,hallazgo,grupo,valor,unidad,n,celda_id,figura,ic_inf,ic_sup,notebook
-Comuna,Mayor ocupación mediana entre comunas con n ≥ 30,Macul,120.0,noches/año,37,f4-comunas,fig1_ocupacion_comuna,,,F4/S3_F4_Visualizacion_Comunicacion.ipynb
-Comuna,Mayor ingreso mediano entre comunas con n ≥ 30,Lo Barnechea,13182780.0,CLP/año,143,f4-comunas,fig1b_ingresos_comuna,,,F4/S3_F4_Visualizacion_Comunicacion.ipynb
-Configuración,Ingreso mediano por plaza de capacidad,1 dormitorio,1975093.75,CLP/plaza/año,2122,f4-configuracion,fig3b_ingreso_huesped_dormitorios,,,F4/S3_F4_Visualizacion_Comunicacion.ipynb
-Comodidades,Diferencia de prevalencia; IC individual del 95 %,self_check_in,15.631483248591183,puntos porcentuales,3313,f4-comodidades,fig5_comodidades_cuartil_superior,12.523780626811265,18.52772373426845,F4/S3_F4_Visualizacion_Comunicacion.ipynb
