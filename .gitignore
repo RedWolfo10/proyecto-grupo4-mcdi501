@@ -2,6 +2,7 @@
 data/raw/*
 data/interim/*
 data/processed/*
+!data/processed/listings_procesado_publicable.csv
 data/derived/**/*.csv
 !data/**/.gitkeep
 !data/**/README.md
