@@ -4,6 +4,7 @@ data/interim/*
 data/processed/*
 !data/processed/listings_procesado_publicable.csv
 data/derived/**/*.csv
+!data/derived/target-high-occupancy/target_high_occupancy.csv
 !data/**/.gitkeep
 !data/**/README.md
 

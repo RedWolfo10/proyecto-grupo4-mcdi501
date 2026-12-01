@@ -31,6 +31,7 @@ Cada paso documenta inputs, outputs, reglas, parámetros, semillas y hashes. No 
 - muestra (→ interim): `e08acbb5a96d11916e70d78b968930e295c8e39ef441871e5fb1ee17aad71042`
 - procesado (→ processed): `4768b63c0891bda301ae00d211d3ba42407650223c1831fc81c6f3f4d95e0590`
 - procesado publicable (→ processed, versionado): `4748308320625a2f7c61214b5488f3433b9b35183d85ebf34522781e136c1c1d`
+- objetivo binario (→ derived/target-high-occupancy, versionado): `c3efe990693abdaf0cf9f21a498a31e50191e2f19d29e500ee30cfc0eebc8248`
 
 ## Versión publicable del procesado
 
