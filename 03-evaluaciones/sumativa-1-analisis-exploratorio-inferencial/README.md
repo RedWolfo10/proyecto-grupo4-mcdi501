@@ -16,14 +16,16 @@ Ver rúbrica de la asignatura y `docs/modeling-policy.md` para las reglas aplica
 
 - Notebook(s):
   - `sumativa1_calidad_datos.ipynb` — punto 1 (preparación y calidad de datos, S1-T1).
+  - `sumativa1_eda.ipynb` — punto 2 (análisis exploratorio de datos, S1-T2).
 - Informe: _por crear_ (S1-T5)
 - Evidencias/figuras:
   - `docs/hallazgos_s1.csv` — cifras de calidad trazables.
+  - `data/derived/target-high-occupancy/` — objetivo binario ≥174 (S1-T0).
 
 ## Estado de avance
 
-En desarrollo. Entregado el bloque de **preparación y calidad de datos** (punto 1):
-carga verificada por hash, reporte de estructura/tipos/faltantes/duplicados/inconsistencias,
-documentación de los 30 anuncios sin precio (P-06), ocupación declarada estimada y censurada en
-255 con descripción por mediana (P-11) y etiquetado de variables con fuga (P-03).
-Pendientes: EDA (S1-T2), estimación e IC (S1-T3), pruebas de hipótesis (S1-T4) e informe (S1-T5).
+En desarrollo. Entregados: **calidad de datos** (punto 1, S1-T1), **objetivo binario ≥174** (S1-T0)
+y **EDA** (punto 2, S1-T2): descriptiva numérica (mediana principal, precio en log) y categórica
+(frecuencias), bivariado (Spearman entre predictores y asociación con la ocupación estimada), con
+interpretación contextual. Respeta P-11 (mediana) y P-03 (sin variables de fuga como ejes).
+Pendientes: estimación e IC (S1-T3), pruebas de hipótesis (S1-T4) e informe (S1-T5).
