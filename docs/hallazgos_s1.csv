@@ -1,0 +1,10 @@
+metrica,valor,celda_origen
+filas,3313.0,celda 2
+columnas,64.0,celda 2
+hash_coincide,1.0,celda 2
+duplicados_id,0.0,celda 6
+duplicados_fila,0.0,celda 6
+ocupacion_mediana,84.0,celda 8
+ocupacion_media,107.1,celda 8
+n_tope_255,439.0,celda 8
+n_alta_ocupacion_174,858.0,celda 8
