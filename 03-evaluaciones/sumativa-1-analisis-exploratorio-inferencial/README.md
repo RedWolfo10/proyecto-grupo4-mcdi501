@@ -17,6 +17,7 @@ Ver rúbrica de la asignatura y `docs/modeling-policy.md` para las reglas aplica
 - Notebook(s):
   - `sumativa1_calidad_datos.ipynb` — punto 1 (preparación y calidad de datos, S1-T1).
   - `sumativa1_eda.ipynb` — punto 2 (análisis exploratorio de datos, S1-T2).
+  - `sumativa1_estimacion_ic.ipynb` — punto 3 (estimación puntual e IC 95%, S1-T3).
 - Informe: _por crear_ (S1-T5)
 - Evidencias/figuras:
   - `docs/hallazgos_s1.csv` — cifras de calidad trazables.
