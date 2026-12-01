@@ -30,6 +30,16 @@ Cada paso documenta inputs, outputs, reglas, parámetros, semillas y hashes. No 
 
 - muestra (→ interim): `e08acbb5a96d11916e70d78b968930e295c8e39ef441871e5fb1ee17aad71042`
 - procesado (→ processed): `4768b63c0891bda301ae00d211d3ba42407650223c1831fc81c6f3f4d95e0590`
+- procesado publicable (→ processed, versionado): `4748308320625a2f7c61214b5488f3433b9b35183d85ebf34522781e136c1c1d`
+
+## Versión publicable del procesado
+
+`data/processed/listings_procesado_publicable.csv` es la **única capa de datos versionada** en el
+repositorio (el resto sigue sin versionarse por licencia CC BY 4.0 de Inside Airbnb). Se deriva de
+`listings_procesado.csv` con `src/mcdi501/data/generar_publicable.py`, que ofusca para publicación:
+el identificador del anuncio (`id`) pasa a un seudónimo estable (SHA-256 truncado) y las coordenadas
+(`latitude`/`longitude`) se redondean a 2 decimales (~1 km). El `host_id` ya venía seudonimizado desde
+MCDI500. Decisión del equipo: DEC-MCDI501-002 (repo metodológico). 3.313 filas × 64 columnas.
 
 ## Obtención de los datos
 
