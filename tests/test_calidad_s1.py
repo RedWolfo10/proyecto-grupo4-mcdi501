@@ -59,5 +59,19 @@ class TestClasificarVariables(unittest.TestCase):
         self.assertEqual(uso["id"], "identificador")
 
 
+class TestReporteFaltantes(unittest.TestCase):
+    def test_cuenta_y_porcentaje(self):
+        df = pd.DataFrame({
+            "a": [1.0, None, 3.0, None],   # 2 de 4 nulos = 50%
+            "b": [1.0, 2.0, 3.0, 4.0],     # 0 nulos
+        })
+        rep = calidad_s1.reporte_faltantes(df).set_index("variable")
+        self.assertEqual(int(rep.loc["a", "n_nulos"]), 2)
+        self.assertEqual(float(rep.loc["a", "pct_nulos"]), 50.0)
+        self.assertEqual(int(rep.loc["b", "n_nulos"]), 0)
+        # ordenado de mayor a menor % de nulos: 'a' primero
+        self.assertEqual(calidad_s1.reporte_faltantes(df)["variable"].iloc[0], "a")
+
+
 if __name__ == "__main__":
     unittest.main()
