@@ -3,8 +3,7 @@
 Estadística Computacional para la Toma de Decisiones (MCDI501). Repositorio de entregables del Grupo 4.
 
 Caso de aplicación: **anuncios de Airbnb en Santiago**, continuando la base trabajada en MCDI500 con
-autorización del profesor. La estructura sigue la organización oficial de la asignatura
-(`jpmaidana/MCDI501-202683`).
+autorización del profesor.
 
 ## Objetivo analítico
 
@@ -13,7 +12,6 @@ usando inferencia, remuestreo y modelamiento predictivo. La ocupación es **esti
 
 ## Estructura
 
-- `01-apuntes/`, `02-diapositivas/`, `04-plantillas/` — carpetas de la estructura del curso.
 - `03-evaluaciones/` — trabajo y entregables por evaluación.
 - `data/` — capas `raw/interim/processed/derived`. Los CSV de Inside Airbnb **no se versionan**
   (licencia CC BY 4.0); se versiona una versión ofuscada y publicable del procesado, verificada por
