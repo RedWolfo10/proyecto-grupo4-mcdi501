@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-(Pendiente de desarrollar según la metodología de 5 pasos.)
+(Pendiente de desarrollar.)
 
 ## Enunciado y referencia
 
