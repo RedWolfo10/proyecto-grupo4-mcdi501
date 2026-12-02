@@ -42,7 +42,7 @@ def verificar_hash(ruta: Path | str, hash_esperado: str) -> dict:
     """Calcula el SHA-256 del archivo y lo compara con el esperado.
 
     Sostiene la trazabilidad de procedencia (CA-01): confirma que el CSV
-    cargado es exactamente el documentado en ``docs/data-lineage.md``.
+    cargado es exactamente el esperado (hash SHA-256 de procedencia).
     """
     ruta = Path(ruta)
     sha = hashlib.sha256()
