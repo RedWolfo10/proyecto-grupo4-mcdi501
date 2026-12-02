@@ -40,7 +40,7 @@ repositorio (el resto sigue sin versionarse por licencia CC BY 4.0 de Inside Air
 `listings_procesado.csv` con `src/mcdi501/data/generar_publicable.py`, que ofusca para publicación:
 el identificador del anuncio (`id`) pasa a un seudónimo estable (SHA-256 truncado) y las coordenadas
 (`latitude`/`longitude`) se redondean a 2 decimales (~1 km). El `host_id` ya venía seudonimizado desde
-MCDI500. Decisión del equipo: DEC-MCDI501-002 (repo metodológico). 3.313 filas × 64 columnas.
+MCDI500. 3.313 filas × 64 columnas.
 
 ## Obtención de los datos
 

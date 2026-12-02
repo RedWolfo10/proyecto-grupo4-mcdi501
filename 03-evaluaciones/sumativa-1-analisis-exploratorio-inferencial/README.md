@@ -2,31 +2,33 @@
 
 ## Objetivo
 
-(Pendiente de desarrollar según la metodología de 5 pasos.)
+Caracterizar el conjunto de anuncios de Airbnb en Santiago y sentar la base inferencial del
+proyecto: calidad de datos, estadística descriptiva, estimación con intervalos de confianza y
+pruebas de hipótesis sobre el objetivo de alta ocupación.
 
 ## Enunciado y referencia
 
-Referencia a la evaluación oficial del profesor. No se republica material institucional protegido.
+Evaluación oficial del profesor. No se republica material institucional protegido.
 
 ## Criterios de aceptación
 
-Ver rúbrica de la asignatura y `docs/modeling-policy.md` para las reglas aplicables.
+Rúbrica de la asignatura y reglas de `docs/modeling-policy.md`.
 
 ## Contenido
 
-- Notebook(s):
-  - `sumativa1_calidad_datos.ipynb` — punto 1 (preparación y calidad de datos, S1-T1).
-  - `sumativa1_eda.ipynb` — punto 2 (análisis exploratorio de datos, S1-T2).
-  - `sumativa1_estimacion_ic.ipynb` — punto 3 (estimación puntual e IC 95%, S1-T3).
-- Informe: _por crear_ (S1-T5)
-- Evidencias/figuras:
+- Notebooks:
+  - `sumativa1_calidad_datos.ipynb` — preparación y calidad de datos.
+  - `sumativa1_eda.ipynb` — análisis exploratorio (descriptiva, categóricas, bivariado).
+  - `sumativa1_estimacion_ic.ipynb` — estimación puntual e intervalos de confianza (incluye la
+    proporción de la variable objetivo).
+  - `sumativa1_pruebas_hipotesis.ipynb` — pruebas de hipótesis.
+- Evidencias:
   - `docs/hallazgos_s1.csv` — cifras de calidad trazables.
-  - `data/derived/target-high-occupancy/` — objetivo binario ≥174 (S1-T0).
+  - `data/derived/target-high-occupancy/` — objetivo binario de alta ocupación (≥ 174 noches).
 
 ## Estado de avance
 
-En desarrollo. Entregados: **calidad de datos** (punto 1, S1-T1), **objetivo binario ≥174** (S1-T0)
-y **EDA** (punto 2, S1-T2): descriptiva numérica (mediana principal, precio en log) y categórica
-(frecuencias), bivariado (Spearman entre predictores y asociación con la ocupación estimada), con
-interpretación contextual. Respeta P-11 (mediana) y P-03 (sin variables de fuga como ejes).
-Pendientes: estimación e IC (S1-T3), pruebas de hipótesis (S1-T4) e informe (S1-T5).
+Bloques técnicos completos: calidad de datos, objetivo binario, análisis exploratorio, estimación
+con intervalos de confianza (medias, medianas y proporción del objetivo) y pruebas de hipótesis.
+La ocupación continua se describe con la mediana (censura en 255) y no se usan como predictores las
+variables derivadas de reseñas. Pendiente: informe técnico en PDF.
